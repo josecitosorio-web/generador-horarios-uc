@@ -21,7 +21,7 @@ public class AulaAmbienteEntity {
     @GeneratedValue(strategy = GenerationType.IDENTITY)
     private Long id;
 
-    @Column(name = "codigo")
+    @Column(name = "codigo", unique = true)
     private String codigo;
 
     @Enumerated(EnumType.STRING)

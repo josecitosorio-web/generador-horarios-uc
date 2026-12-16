@@ -9,23 +9,21 @@ import com.example.genedor_horarios.bloqueHorario.BloqueHorarioEntity;
 @Service
 public class CursoServiceImpl implements CursoService {
 
-
     private final CursoRepository cursoRepository;
-
 
     public CursoServiceImpl(CursoRepository cursoRepository) {
         this.cursoRepository = cursoRepository;
     }
 
     @Override
-    public List<Curso> listarTodos () {
+    public List<Curso> listarTodos() {
 
         return CursoAdapter.toModelList(cursoRepository.findAll());
 
     }
 
     @Override
-    public void agregarCurso (Curso curso) {
+    public void agregarCurso(Curso curso) {
 
         cursoRepository.save(CursoAdapter.toEntity(curso));
 
@@ -46,27 +44,37 @@ public class CursoServiceImpl implements CursoService {
     }
 
     @Override
-    public Long cantidadCurso () {
+    public Long cantidadCurso() {
 
         return cursoRepository.count();
 
-    }   
+    }
 
-    @Override 
-    public boolean programacionHorasSyllabus (CursoEntity curso, List<BloqueHorarioEntity> bloquesCandidatos) {
+    @Override
+    public boolean programacionHorasSyllabus(CursoEntity curso, List<BloqueHorarioEntity> bloquesCandidatos) {
 
-        boolean resultado = true;
-        double cantidadHoras = bloquesCandidatos.size() * 1.5;
+        boolean resultado = false;
+        double horasCandidataTeorico = 0;
+        double horasCandidataPractico = 0;
+        double cantidadHorasTeoricoCurso = curso.getHorasTeoricas();
+        double cantidadHorasPracticaCurso = curso.getHorasPracticas();
 
+        for (BloqueHorarioEntity bloqueCandidato : bloquesCandidatos) {
 
-        if(cantidadHoras != curso.getHorasPracticas()) {
-
-            resultado = false;
+            if (bloqueCandidato.getNrc().getEsPrincipal()) {
+                horasCandidataTeorico++;
+            } else {
+                horasCandidataPractico++;
+            }
 
         }
 
+        if (cantidadHorasTeoricoCurso == horasCandidataTeorico * 2 && cantidadHorasPracticaCurso == horasCandidataPractico * 2) {
+            resultado = true;
+            
+        }
 
-        return  resultado;
+        return resultado;
 
     }
 }

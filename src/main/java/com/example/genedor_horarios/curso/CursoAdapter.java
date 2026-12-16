@@ -11,8 +11,10 @@ public class CursoAdapter {
         Curso model = new Curso();
         model.setId(entity.getId());
         model.setCodigo(entity.getCodigo());
-        model.setNombre(entity.getNombre());
         model.setCreditos(entity.getCreditos());
+        model.setNombre(entity.getNombre());
+        model.setHorasTeoricas(entity.getHorasTeoricas());
+        model.setHorasPracticas(entity.getHorasPracticas());
 
         return model;
     }
@@ -23,8 +25,10 @@ public class CursoAdapter {
         CursoEntity entity = new CursoEntity();
         entity.setId(model.getId());
         entity.setCodigo(model.getCodigo());
-        entity.setNombre(model.getNombre());
         entity.setCreditos(model.getCreditos());
+        entity.setNombre(model.getNombre());
+        entity.setHorasTeoricas(model.getHorasTeoricas());
+        entity.setHorasPracticas(model.getHorasPracticas());
 
         return entity;
     }

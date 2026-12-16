@@ -2,6 +2,7 @@ package com.example.genedor_horarios.bloqueHorario;
 
 import java.time.LocalTime;
 
+import com.example.genedor_horarios.aulaAmbiente.AulaAmbiente;
 import com.example.genedor_horarios.nrc.Nrc;
 
 public class BloqueHorario {
@@ -10,12 +11,12 @@ public class BloqueHorario {
     private DiaSemana dia;
     private LocalTime horaInicio;
     private LocalTime horaFin;
-    private String aula;
+    private AulaAmbiente aula;
     private Nrc nrc;
 
     public BloqueHorario () {}
 
-    public BloqueHorario (Long id, DiaSemana dia, LocalTime horaInicio, LocalTime horaFin, String aula, Nrc nrc) {
+    public BloqueHorario (Long id, DiaSemana dia, LocalTime horaInicio, LocalTime horaFin, AulaAmbiente aula, Nrc nrc) {
 
         this.id = id;
         this.dia = dia;
@@ -38,8 +39,8 @@ public class BloqueHorario {
     public LocalTime getHoraFin () {return this.horaFin;}
     public void setHoraFin (LocalTime horaFin) {this.horaFin = horaFin;}
 
-    public String getAula () {return this.aula;}
-    public void setAula (String aula) {this.aula = aula;}
+    public AulaAmbiente getAula () {return this.aula;}
+    public void setAula (AulaAmbiente aula) {this.aula = aula;}
 
     public Nrc getNrc () {return this.nrc;}
     public void setNrc (Nrc nrc) {this.nrc = nrc;}

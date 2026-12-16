@@ -21,12 +21,12 @@ public class CursoEntity {
 
     @Column(name = "codigo")
     private String codigo;
+    
+    @Column(name = "creditos")
+    private Integer creditos;
 
     @Column(name = "nombre")
     private String nombre;
-
-    @Column(name = "creditos")
-    private Integer creditos;
 
     @Column(name = "horas_teoricas")
     private Integer horas_teoricas;
@@ -72,7 +72,7 @@ public class CursoEntity {
     public void setHorasPracticas(Integer horas_practicas) { this.horas_practicas = horas_practicas;}
 
     public List<DocenteCursoEntity> getDocenteCursos() {return this.docenteCursos;}
-    public void setDocentesCursos(List<DocenteCursoEntity> docenteCursos) {this.docenteCursos = docenteCursos;}
+    public void setDocenteCursos(List<DocenteCursoEntity> docenteCursos) {this.docenteCursos = docenteCursos;}
     
     public List<NrcEntity> getNrcs() { return this.nrcs; }
     public void setNrcs(List<NrcEntity> nrcs) { this.nrcs = nrcs; }

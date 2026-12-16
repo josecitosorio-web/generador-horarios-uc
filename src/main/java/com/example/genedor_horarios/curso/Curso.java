@@ -4,8 +4,8 @@ public class Curso {
     
     private Long id;
     private String codigo;
-    private String nombre;
     private Integer creditos;
+    private String nombre;
     private Integer horas_teoricas;
     private Integer horas_practicas;
 

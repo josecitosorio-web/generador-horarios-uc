@@ -23,14 +23,14 @@ Los requerimientos redactado a continuación estaran relacionados en base a sus 
 ---
 ## BloqueHorarioService
 - [X] RF-06: El sistema deberá permitir registrar los bloques horarios establecidos por la universidad.
-- [ ] RN-04: Todos los bloques de horarios deben respetar el rango establecido por la universidad (guiarse de la primera versión de Kairos).
-- [ ] RN-06: La programación de las horas de clase de un docente debe realizarse dentro de los periodos de disponibilidad que este haya declarado.
+- [x] RN-04: Todos los bloques de horarios deben respetar el rango establecido por la universidad (guiarse de la primera versión de Kairos).
+- [X] RN-06: La programación de las horas de clase de un docente debe realizarse dentro de los periodos de disponibilidad que este haya declarado.
 - [ ] RN-09: Un docente no puede tener dos cursos programados en el mismo bloque horario.
 - [ ] RN-10: Un aula o ambiente no puede ser asignado a más de un curso en el mismo bloque horario.
 - [ ] RN-12: La programación de cursos debe considerar la disponibilidad de los ambientes y laboratorios requeridos para su desarrollo.
-- [ ] RN-13: Los bloques horarios del turno mañana deben encontrarse dentro del rango de 07:00 a 13:30.
-- [ ]  RN-14: Los bloques horarios del turno tarde deben encontrarse dentro del rango de 14:00 a 18:50.
-- [ ] RN-15: Los bloques horarios del turno noche deben encontrarse dentro del rango de 19:00 a 22:30.
+- [X] RN-13: Los bloques horarios del turno mañana deben encontrarse dentro del rango de 07:00 a 13:30.
+- [X]  RN-14: Los bloques horarios del turno tarde deben encontrarse dentro del rango de 14:00 a 18:50.
+- [X] RN-15: Los bloques horarios del turno noche deben encontrarse dentro del rango de 19:00 a 22:30.
 ---
 ## MOTOR DE GENERACION
 - [ ] RN-11: Los cursos que puedan ser llevados simultáneamente por los estudiantes no deben presentar cruces de horario.  

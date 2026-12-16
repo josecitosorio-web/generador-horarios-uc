@@ -70,3 +70,12 @@
 ## Realizado
 - inclusión de una nueva regla de negocio la cual 1 hora pedagógica equivale a 45 minutos
 - creación de nuevo atributo en la entidad NRC para su respectiva comparacion en futuros service
+
+# 15/12/2026
+## Realizado
+- modificaciones del archivo CursoAdapter para que convierta también tanto las horas prácticas como teóricas
+- refactorizacion del metodo programacionHorasSyllabus para que valide en base a las horas pedagogicas tanto practicos como teoricos
+- agregamo en el aibuto codigo de AulaAmbienteEntity el unique = True
+- se agregó un nuevo metodo de findByCodigo en AulaAmbienteEntityRepository
+- se modifico tanto el model, entity y adapter del bloquehorario para que puedan estar en el mismo formato del aula
+- se implementa el servicio de BloqueEstaDentroDisponibilidadDocente para validar de que el bloque horario este dentro de la disponibilidad del docente en base a su turno
