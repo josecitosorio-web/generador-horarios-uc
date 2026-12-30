@@ -1,6 +1,7 @@
 package com.example.genedor_horarios.docenteCurso;
 
-import com.example.genedor_horarios.curso.Curso;
+import com.example.genedor_horarios.curso.CursoEntity;
+import com.example.genedor_horarios.docente.DocenteEntity;
 
 import jakarta.persistence.Entity;
 import jakarta.persistence.JoinColumn;
@@ -10,11 +11,11 @@ import jakarta.persistence.ManyToOne;
 public class DocenteCursoEntity {
     @ManyToOne
     @JoinColumn(name = "curso_id")
-    private Curso curso;
+    private CursoEntity curso;
 
     @ManyToOne
     @JoinColumn(name = "docente_id")
-    private Docente docente;
+    private DocenteEntity docente;
 
     public DocenteCursoEntity() {}
 }
