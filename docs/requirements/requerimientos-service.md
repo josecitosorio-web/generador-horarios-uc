@@ -6,7 +6,7 @@ Los requerimientos redactado a continuación estaran relacionados en base a sus 
 - [X] RF-04: El sistema deberá permitir registrar la disponibilidad horaria de los docentes.
 - [X] RN-05: La disponibilidad declarada por el docente debe corresponder a periodos de tiempo en los que puede ser programado para dictar clases (mañana, tarde o noche).
 - [X] RN-07: La cantidad de horas programadas para un docente debe considerar la carga horaria correspondiente a los cursos que tiene asignados.
-- [X] RN-16: La disponibilidad del docente debe declararse indicando el turno o los turnos en los que tiene disponibilidad: mañana, tarde o noche.
+- [X] RN-16: La disponibilidad del docente debe declararse indicando el turno en los que tiene disponibilidad: mañana, tarde o noche.
 ---
 ## CursoService
 - [X] RF-01: El sistema deberá permitir al administrador registrar los cursos correspondientes a los planes de estudio de la carrera de Ingeniería de Sistemas e Informática.

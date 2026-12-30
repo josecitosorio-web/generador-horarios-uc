@@ -79,3 +79,7 @@
 - se agregó un nuevo metodo de findByCodigo en AulaAmbienteEntityRepository
 - se modifico tanto el model, entity y adapter del bloquehorario para que puedan estar en el mismo formato del aula
 - se implementa el servicio de BloqueEstaDentroDisponibilidadDocente para validar de que el bloque horario este dentro de la disponibilidad del docente en base a su turno
+
+# 29/12/2026
+## Realizado
+- 
