@@ -18,4 +18,15 @@ public class DocenteCursoEntity {
     private DocenteEntity docente;
 
     public DocenteCursoEntity() {}
+
+    public DocenteCursoEntity (CursoEntity curso, DocenteEntity docente) {
+        this.curso = curso;
+        this.docente = docente;
+    }
+
+    public CursoEntity getCurso () {return  this.curso;}
+    public void setCurso (CursoEntity curso) {this.curso = curso;}
+
+    public DocenteEntity getDocente () {return this.docente;}
+    public void setDocente (DocenteEntity docente) {this.docente = docente;}
 }
