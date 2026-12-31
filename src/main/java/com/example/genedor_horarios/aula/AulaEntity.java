@@ -26,7 +26,7 @@ public class AulaEntity {
     private TipoAula tipoAula;
 
     // RELACIONES CON LAS OTRAS ENTIDADES
-    @OneToMany(mappedBy = "tipoAula")
+    @OneToMany(mappedBy = "aula")
     private List<BloqueHorarioEntity> bloquesHorarios = new ArrayList<>();
 
     public AulaEntity () {}

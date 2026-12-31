@@ -2,6 +2,7 @@ package com.example.genedor_horarios.bloqueHorario;
 
 import java.time.LocalTime;
 
+import com.example.genedor_horarios.aula.AulaEntity;
 import com.example.genedor_horarios.nrc.NrcEntity;
 
 import jakarta.persistence.Column;
@@ -31,23 +32,28 @@ public class BloqueHorarioEntity {
     @Column(name = "hora_fin")
     private LocalTime horaFin;
 
-    @Column(name = "aula")
-    private String aula;
+    @Column(name = "tipo_sesion")
+    private TipoSesion tipoSesion;
+
+    // RELACIONES CON LAS OTRAS ENTIDADES
 
     @ManyToOne
     @JoinColumn(name = "nrc_id")
     private NrcEntity nrc;
 
+    @ManyToOne
+    @JoinColumn(name = "aula_id")
+    private AulaEntity aula;
+
     public BloqueHorarioEntity () {}
 
-    public BloqueHorarioEntity (DiaSemana dia, LocalTime horaInicio, LocalTime horaFin, String aula, NrcEntity nrc) {
+    public BloqueHorarioEntity (DiaSemana dia, LocalTime horaInicio, LocalTime horaFin, TipoSesion tipoSesion) {
 
         this.dia = dia;
         this.horaInicio = horaInicio;
         this.horaFin = horaFin;
-        this.aula = aula;
-        this.nrc = nrc;
-
+        this.tipoSesion = tipoSesion;
+        
     }
 
     public Long getId () {return this.id;}
@@ -62,10 +68,13 @@ public class BloqueHorarioEntity {
     public LocalTime getHoraFin () {return this.horaFin;}
     public void setHoraFin (LocalTime horaFin) {this.horaFin = horaFin;}
 
-    public String getAula () {return this.aula;}
-    public void setAula (String aula) {this.aula = aula;}
+    public TipoSesion getTipoSesion () {return this.tipoSesion;}
+    public void setTipoSesion (TipoSesion tipoSesion) {this.tipoSesion = tipoSesion;}
 
     public NrcEntity getNrc () { return this.nrc;}
     public void setNrc (NrcEntity nrc) { this.nrc = nrc;}
+
+    public AulaEntity getAula () {return this.aula;}
+    public void setAula (AulaEntity aula) {this.aula = aula;}
 
 }
