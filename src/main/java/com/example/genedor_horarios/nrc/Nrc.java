@@ -1,6 +1,5 @@
 package com.example.genedor_horarios.nrc;
 
-import com.example.genedor_horarios.curso.Curso;
 
 public class Nrc {
     
